@@ -1,0 +1,20 @@
+### get all movies
+GET http://localhost:8090/webapi/movies
+
+### get movie by id
+GET http://localhost:8090/webapi/movies/1
+
+### get movies by director id=1
+GET http://localhost:8090/webapi/directors/1/movies
+
+### create new movie (requires ADMIN auth)
+POST http://localhost:8090/webapi/movies
+Content-Type: application/json
+Authorization: Basic user1 user1
+
+{
+  "title": "Apocalypse Yesterday",
+  "poster": "https://www.kinoteka.pl/img/logo.png",
+  "rating": 4.5,
+  "director": { "id": 3 }
+}

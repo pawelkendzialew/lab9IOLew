@@ -1,0 +1,6 @@
+### get all cinemas
+GET http://localhost:8070/webapi/cinemas
+
+### get cinemas playing movie id=1
+GET http://localhost:8070/webapi/movies/1/cinemas
+Accept: application/json
